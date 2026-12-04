@@ -207,13 +207,13 @@ export default function App() {
   return (
     <main>
       <h1>Refs Lab</h1>
-      <Part title="Part A · Variable vs state vs ref"><ComparisonTable /><RefCounter /></Part>
-      <Part title="Part B · Focus an input"><SearchFocus /></Part>
-      <Part title="Part C · Scroll and measure"><ScrollAndMeasure /></Part>
-      <Part title="Part D · Native dialog"><ConfirmDialog /></Part>
-      <Part title="Part E · Stopwatch"><Stopwatch /></Part>
-      <Part title="Part F · Reusable MyInput (React 19 ref prop)"><Form /></Part>
-      <Part title="Part G · Testing"><Tests /></Part>
+      <Part title="Variable vs state vs ref"><ComparisonTable /><RefCounter /></Part>
+      <Part title="Focus an input"><SearchFocus /></Part>
+      <Part title="Scroll and measure"><ScrollAndMeasure /></Part>
+      <Part title="Native dialog"><ConfirmDialog /></Part>
+      <Part title="Stopwatch"><Stopwatch /></Part>
+      <Part title="Reusable MyInput (React 19 ref prop)"><Form /></Part>
+      <Part title="Testing"><Tests /></Part>
     </main>
   );
 }
