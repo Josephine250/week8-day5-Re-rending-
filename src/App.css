@@ -1,0 +1,12 @@
+main { max-width: 720px; margin: 0 auto; padding: 24px; font-family: system-ui, sans-serif; line-height: 1.5; }
+.part { border: 1px solid #8884; border-radius: 8px; padding: 16px; margin-bottom: 20px; }
+.part h2 { margin-top: 0; font-size: 1.15rem; }
+button { margin: 4px 6px 4px 0; padding: 6px 12px; cursor: pointer; }
+input { padding: 6px; }
+table { border-collapse: collapse; width: 100%; margin-bottom: 12px; }
+th, td { border: 1px solid #8886; padding: 6px 8px; text-align: left; }
+.box { width: 220px; padding: 16px; border: 1px solid; margin: 8px 0; }
+.tall { height: 500px; display: grid; place-items: center; background: #8881; margin: 12px 0; }
+.details { padding: 12px; border-left: 4px solid #2a7; }
+.note { font-size: .92rem; opacity: .85; }
+dialog { padding: 20px; border-radius: 8px; }
